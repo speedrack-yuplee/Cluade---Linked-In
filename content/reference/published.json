@@ -304,5 +304,14 @@
     "layout": "detail",
     "hook": "A reset date does not move because a vessel did. That is what domestic stock is for.",
     "chars": 1002
+  },
+  {
+    "date": "2026-11-30",
+    "pillar": "supply",
+    "pillar_name": "Supply and logistics",
+    "subject": "(brand)",
+    "layout": "plain",
+    "hook": "Every online order is a box that leaves a back room. The back room is the constraint nobody merchandises.",
+    "chars": 1131
   }
 ]
