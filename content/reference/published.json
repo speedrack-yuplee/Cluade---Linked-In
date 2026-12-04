@@ -322,5 +322,14 @@
     "layout": "award",
     "hook": "The RangeMe judges are retailers. That is the only reason this award is worth mentioning.",
     "chars": 827
+  },
+  {
+    "date": "2026-12-04",
+    "pillar": "reference",
+    "pillar_name": "Installed reference",
+    "subject": "Installed: a university in Korea",
+    "layout": "reference",
+    "hook": "A university in Korea needed a store room off a teaching building to hold more, without a contractor and without touching the building.",
+    "chars": 921
   }
 ]
