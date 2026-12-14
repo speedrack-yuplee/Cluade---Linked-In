@@ -358,5 +358,14 @@
     "layout": "product",
     "hook": "A boltless frame sounds like a shortcut. It is the harder engineering choice.",
     "chars": 919
+  },
+  {
+    "date": "2026-12-14",
+    "pillar": "seasonal",
+    "pillar_name": "Q4 seasonal",
+    "subject": "the 24-inch rolling pegboard cart",
+    "layout": "figure",
+    "hook": "0 bolts — HANDiLOCK locks the frame together by hand.",
+    "chars": 588
   }
 ]
