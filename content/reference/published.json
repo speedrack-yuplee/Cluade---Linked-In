@@ -367,5 +367,14 @@
     "layout": "figure",
     "hook": "0 bolts — HANDiLOCK locks the frame together by hand.",
     "chars": 588
+  },
+  {
+    "date": "2026-12-16",
+    "pillar": "supply",
+    "pillar_name": "Supply and logistics",
+    "subject": "(brand)",
+    "layout": "full",
+    "hook": "Buyers ask about the product first and the supply chain second. The second answer decides it.",
+    "chars": 1011
   }
 ]
