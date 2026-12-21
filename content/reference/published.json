@@ -385,5 +385,14 @@
     "layout": "reference",
     "hook": "This is a windowless store room for departmental equipment at an arts university in Korea. The shelving went up by hand, in an afternoon.",
     "chars": 910
+  },
+  {
+    "date": "2026-12-21",
+    "pillar": "project",
+    "pillar_name": "Project solution",
+    "subject": "the 28-inch narrow-depth shelving unit",
+    "layout": "detail",
+    "hook": "How can hotels and residential projects provide more storage without making rooms feel crowded?",
+    "chars": 845
   }
 ]
