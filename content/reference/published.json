@@ -403,5 +403,14 @@
     "layout": "product",
     "hook": "Ever struggled to fit diverse inventory perfectly onto your shelves?",
     "chars": 859
+  },
+  {
+    "date": "2026-12-28",
+    "pillar": "seasonal",
+    "pillar_name": "Q4 seasonal",
+    "subject": "the 47.7-inch five-tier garage shelving unit",
+    "layout": "detail",
+    "hook": "The week after Christmas is the year's biggest sort: returns in, decorations away, garages emptied out in January.",
+    "chars": 790
   }
 ]
