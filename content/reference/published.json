@@ -412,5 +412,14 @@
     "layout": "detail",
     "hook": "The week after Christmas is the year's biggest sort: returns in, decorations away, garages emptied out in January.",
     "chars": 790
+  },
+  {
+    "date": "2026-12-30",
+    "pillar": "manufacturing",
+    "pillar_name": "Made in Korea",
+    "subject": "the white 47.7-inch five-tier shelving unit",
+    "layout": "full",
+    "hook": "The fastest way to lose a customer is an assembly step they cannot finish.",
+    "chars": 939
   }
 ]
